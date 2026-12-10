@@ -6,3 +6,6 @@ Reactor rooms should be designed with specific requirements in mind.
 | 1x          | Reactor          |             |
 | 1x          | 'Reactor cabinet'|             |
 | 1x          | Fire extinguisher bracket
+
+
+The electrical room/rooms should be located next to or near to the reactor room.
