@@ -1,9 +1,13 @@
+--------------------------------------------------------------------------------------------------------------------
+
 # Layout
 
 ## Ballasts
 
 The ballast/ballasts should ideally be the lowest point in the submarine layout.   
 This way the ballast pumps can be used to pump out excess water that drains into the ballast.
+
+--------------------------------------------------------------------------------------------------------------------
 
 # Spawnpoints
 
@@ -26,3 +30,6 @@ Below is a table of the recommended tags to add to human spawnpoints.
 | Medical Doctor          | `id_medic`                 | `id_medic`                 | `id_crew`
 | Security Officer        | `id_security`              | `id_security`              | `id_crew`
 | Captain                 | `id_captain`               | `id_captain`               | `id_crew`
+
+
+--------------------------------------------------------------------------------------------------------------------
