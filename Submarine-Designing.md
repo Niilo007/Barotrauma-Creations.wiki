@@ -13,12 +13,16 @@ It is recommended to assign specific 'ID Card tags' to spawnpoints.
 
 Below is a table of the recommended tags to add to human spawnpoints.
 
-| Spawnpoint Assigned Job | Recommended Minimum Tags   | Recommended Tags           |
-|-------------------------|----------------------------|----------------------------|
-| Any                     | None                       | None      
-| Assistant               | None                       | `id_assistant`
-| Engineer                | None                       | `id_engineer`
-| Mechanic                | None                       | `id_mechanic`
-| Medical Doctor          | `id_medic`                 | `id_medic`
-| Security Officer        | `id_security`              | `id_security`
-| Captain                 | `id_captain`               | `id_captain`    
+| Spawnpoint Assigned Job | Recommended Minimum Tags   | Recommended Tags           | Additional Suggested Tags |
+|-------------------------|----------------------------|----------------------------|---------------------------|
+| Prisoner                | None                       | None                       | None
+| Commoner                | None                       | None                       | None
+| VIP                     | None                       | None                       | None
+| Bodyguard               | None                       | None                       | None
+| Any                     | None                       | None                       | `id_crew`
+| Assistant               | None                       | `id_assistant`             | `id_crew`
+| Engineer                | None                       | `id_engineer`              | `id_crew`
+| Mechanic                | None                       | `id_mechanic`              | `id_crew`
+| Medical Doctor          | `id_medic`                 | `id_medic`                 | `id_crew`
+| Security Officer        | `id_security`              | `id_security`              | `id_crew`
+| Captain                 | `id_captain`               | `id_captain`               | `id_crew`
